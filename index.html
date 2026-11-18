@@ -4,11 +4,11 @@
 <style>img,svg,video{max-width:100%;height:auto;display:block}</style>
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Skkytop ACE Series Solar Modules — High-Efficiency Modules for B2B Solar Projects</title>
-  <meta name="description" content="Skkytop ACE Series solar modules: Mono PERC and N-Type TOPCon bifacial technology, 540–650 Wp capacity range, up to 24.06% efficiency, 30-year linear performance warranty. Request a quotation for your EPC or development project.">
+  <title>Skkytop ACE Series – High-Efficiency Solar Modules Engineered for Long-Term Performance</title>
+  <meta name="description" content="Power your solar projects with Skkytop ACE Series solar modules, designed to deliver dependable energy generation through advanced cell technology, bifacial construction and durable module engineering.">
   <meta name="theme-color" content="#1a4d8f">
   <meta property="og:title" content="Skkytop ACE Series Solar Modules">
-  <meta property="og:description" content="Mono PERC and N-Type TOPCon bifacial technology, 540–650 Wp, up to 24.06% efficiency, 30-year linear performance warranty.">
+  <meta property="og:description" content="Power your solar projects with Skkytop ACE Series solar modules, designed to deliver dependable energy generation through advanced cell technology, bifacial construction and durable module engineering.">
   <meta property="og:type" content="website">
   <!-- DEPLOY STEP: replace content="" below with absolute live URL -->
   <meta property="og:url" content="">
@@ -1109,6 +1109,53 @@
     }
 
     /* =====================================================
+       FAQ (native details/summary accordion, reuses .selection-item card)
+    ===================================================== */
+    #faq {
+      padding: var(--section-pad) 0;
+      background: var(--brand-panel);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      list-style: none;
+      cursor: pointer;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item summary h3 { margin-bottom: 0; }
+
+    .faq-item summary::after {
+      content: '+';
+      flex-shrink: 0;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      line-height: 1;
+      color: var(--brand-accent);
+      transition: transform 0.2s var(--ease-out);
+    }
+
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+
+    .faq-item summary:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    .faq-item p { margin-top: 12px; }
+
+    /* =====================================================
        ENQUIRY FORM
     ===================================================== */
     #enquiry-form {
@@ -1835,32 +1882,32 @@
       <div class="page-hero-content">
         <div class="container">
           <div class="page-hero-inner">
-            <span class="page-hero-kicker">Skkytop Solar</span>
-            <h1>ACE Series: <span class="accent-word">540–650 Wp</span> Solar Modules Built for Long-Term B2B Project Performance</h1>
+            <span class="page-hero-kicker">Skkytop ACE Series</span>
+            <h1><span class="accent-word">High-Efficiency</span> Solar Modules Engineered for Long-Term Performance</h1>
             <div class="page-hero-lede">
-              <p>Mono PERC and N-Type TOPCon bifacial technology in a single product family. Glass-to-glass construction across every model. Module efficiency up to <strong style="color:rgba(255,255,255,0.95)">24.06%</strong> at the top of the range.</p>
-              <p>12-year product warranty. 30-year linear performance warranty. Manufactured under automated processes with Pre and Post EL Testing and Flash Testing at every stage.</p>
+              <p>Power your solar projects with Skkytop ACE Series solar modules, designed to deliver dependable energy generation through advanced cell technology, bifacial construction and durable module engineering.</p>
+              <p>From commercial rooftops and industrial facilities to large-scale solar installations, the ACE Series offers a range of Mono PERC and N-Type TOPCon modules to match different project requirements.</p>
             </div>
             <div class="page-hero-actions">
-              <a href="#enquiry-form" class="btn btn--primary">Request a Quotation</a>
-              <a href="#product-range" class="btn btn--ghost">See the Product Range</a>
+              <a href="#enquiry-form" class="btn btn--primary">Request a Quote</a>
+              <a href="#product-range" class="btn btn--ghost">Explore ACE Modules</a>
             </div>
             <div class="hero-stats" aria-label="Key figures">
               <div class="hero-stat">
                 <div class="hero-stat-value">24.06%</div>
-                <div class="hero-stat-label">Peak Module Efficiency</div>
+                <div class="hero-stat-label">Maximum Module Efficiency</div>
               </div>
               <div class="hero-stat">
                 <div class="hero-stat-value">650 Wp</div>
-                <div class="hero-stat-label">Maximum Capacity</div>
+                <div class="hero-stat-label">Highest Wattage</div>
               </div>
               <div class="hero-stat">
                 <div class="hero-stat-value">30-Year</div>
                 <div class="hero-stat-label">Linear Performance Warranty</div>
               </div>
               <div class="hero-stat">
-                <div class="hero-stat-value">5</div>
-                <div class="hero-stat-label">Model Variants</div>
+                <div class="hero-stat-value">12-Year</div>
+                <div class="hero-stat-label">Product Warranty</div>
               </div>
             </div>
           </div>
@@ -1872,26 +1919,26 @@
     <div class="marquee-strip" aria-label="ACE Series capabilities" role="marquee">
       <div class="marquee-track" aria-hidden="true">
         <!-- First set -->
-        <span class="marquee-item">EPC Contractors<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Solar Developers<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Utility-Scale Projects<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Rooftop Installations<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Ground-Mounted Solar<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Floating Solar<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Industrial &amp; Commercial<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Hybrid Integration<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Agricultural Solar<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Mono PERC 10BB<span class="marquee-dot"></span></span>
+        <span class="marquee-item">N-Type TOPCon 16BB<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Bifacial Glass-to-Glass Construction<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Industrial Rooftop Solar<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Commercial Solar Projects<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Utility-Scale Solar Farms<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Agricultural Solar Applications<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Floating Solar Projects<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Hybrid Solar Systems<span class="marquee-dot"></span></span>
         <span class="marquee-item">Module Selection Assistance<span class="marquee-dot"></span></span>
         <!-- Duplicate for seamless loop -->
-        <span class="marquee-item">EPC Contractors<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Solar Developers<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Utility-Scale Projects<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Rooftop Installations<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Ground-Mounted Solar<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Floating Solar<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Industrial &amp; Commercial<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Hybrid Integration<span class="marquee-dot"></span></span>
-        <span class="marquee-item">Agricultural Solar<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Mono PERC 10BB<span class="marquee-dot"></span></span>
+        <span class="marquee-item">N-Type TOPCon 16BB<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Bifacial Glass-to-Glass Construction<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Industrial Rooftop Solar<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Commercial Solar Projects<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Utility-Scale Solar Farms<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Agricultural Solar Applications<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Floating Solar Projects<span class="marquee-dot"></span></span>
+        <span class="marquee-item">Hybrid Solar Systems<span class="marquee-dot"></span></span>
         <span class="marquee-item">Module Selection Assistance<span class="marquee-dot"></span></span>
       </div>
     </div>
@@ -1905,30 +1952,37 @@
           </div>
           <div class="split-content-col">
             <div class="reveal">
-              <span class="kicker">Who It's For</span>
-              <h2 id="audience-heading">Designed for Project-Driven Solar Buyers</h2>
-              <p>The ACE Series is specified by buyers who evaluate modules on project performance criteria, not just rated wattage. Rated wattage alone does not capture how a module behaves under real operating temperatures, how it performs with available roof or land area, or how rear-side power generation potential factors into a project's energy model.</p>
+              <span class="kicker">The Right Module</span>
+              <h2 id="audience-heading">Getting More from Every Solar Installation Starts with the Right Module</h2>
+              <p>Installing solar panels is a long-term investment. But choosing a module based only on its rated wattage can lead to an incomplete assessment of project performance.</p>
+              <p>Factors such as module efficiency, temperature behaviour, rear-side power generation, installation conditions and long-term degradation all influence how a solar installation performs. For commercial and industrial projects, these considerations become especially important when evaluating available installation space, expected energy output and overall project economics.</p>
+              <p>That’s where the Skkytop ACE Series makes a difference. Combining established Mono PERC technology with advanced N-Type TOPCon bifacial modules, the ACE Series provides multiple options for solar developers, EPC contractors and industrial project owners.</p>
+              <h3 class="certs-heading">Solar Modules for Different Project Requirements</h3>
             </div>
             <div class="audience-cards" role="list">
               <div class="audience-card reveal reveal-delay-1" role="listitem">
-                <h4>EPC Contractors</h4>
-                <p>Module consistency, verifiable manufacturing quality controls, and datasheet-backed specifications matter when you are responsible for project delivery. The ACE Series is manufactured under automated processes with Pre and Post EL Testing at every unit.</p>
+                <h4>Industrial Rooftop Solar</h4>
+                <p>Utilise available factory roof space to support on-site renewable electricity generation.</p>
               </div>
               <div class="audience-card reveal reveal-delay-2" role="listitem">
-                <h4>Solar Developers</h4>
-                <p>Project bankability depends on credible performance warranties and certified product standards. All ACE Series models carry a 12-year product warranty and 30-year linear performance warranty, with IEC 61215 and IEC 61730 certifications.</p>
+                <h4>Commercial Solar Projects</h4>
+                <p>Explore solar module options for commercial facilities and institutional buildings.</p>
               </div>
               <div class="audience-card reveal reveal-delay-3" role="listitem">
-                <h4>Industrial and Commercial Project Owners</h4>
-                <p>Limited rooftop area and high energy demand often require higher-efficiency modules. The ACE Series addresses this with efficiency figures from up to 21.48% (ACE 580–600 Wp) to up to 24.06% (ACE MAX 615–650 Wp).</p>
+                <h4>Utility-Scale Solar Farms</h4>
+                <p>Evaluate high-wattage bifacial modules for large-scale solar installations.</p>
               </div>
               <div class="audience-card reveal reveal-delay-4" role="listitem">
-                <h4>Utility-Scale and Floating Solar Developers</h4>
-                <p>Large-scale ground-mounted and floating installations benefit from bifacial glass-to-glass construction with an 80% ±5% bifaciality factor (ACE MAX datasheets) and high mechanical load ratings.</p>
+                <h4>Agricultural Solar Applications</h4>
+                <p>Consider solar solutions for suitable agricultural and rural energy projects.</p>
               </div>
               <div class="audience-card reveal reveal-delay-5" role="listitem">
-                <h4>Agricultural and Hybrid System Integrators</h4>
-                <p>Projects combining solar with agricultural use or hybrid storage configurations require modules suited to varied structural and performance conditions. The ACE Series range covers these project types.</p>
+                <h4>Floating Solar Projects</h4>
+                <p>Explore project-specific solar module configurations for suitable water-body installations.</p>
+              </div>
+              <div class="audience-card reveal reveal-delay-5" role="listitem">
+                <h4>Hybrid Solar Systems</h4>
+                <p>Integrate solar generation into appropriately designed hybrid energy systems.</p>
               </div>
             </div>
           </div>
@@ -1941,58 +1995,90 @@
       <div class="container">
         <div class="section-intro reveal">
           <span class="kicker">Technology</span>
-          <h2 id="technology-heading">Mono PERC and N-Type TOPCon Bifacial: What the Technologies Mean for Your Project</h2>
-          <p>The ACE Series covers two distinct cell technologies across its model variants. Understanding the practical differences between Mono PERC and N-Type TOPCon bifacial is relevant to module selection for specific project types, installation conditions, and performance targets.</p>
+          <h2 id="technology-heading">Solar Technology That Supports Better Project Performance</h2>
         </div>
 
         <div class="tech-primary reveal">
           <div class="tech-card--primary">
-            <span class="tech-badge">Mono PERC</span>
+            <span class="tech-badge">Mono PERC 10BB</span>
             <h3>Mono PERC Technology</h3>
-            <p>A well-established monocrystalline cell architecture that improves efficiency through a rear passivation layer reducing electron recombination. The ACE 540–555 Wp and ACE 580–600 Wp variants use Mono PERC technology, delivering module efficiencies up to 21.56% and 21.48% respectively (datasheet maximum values). Bifacial glass-to-glass construction applies across the ACE Series, so Mono PERC models also offer rear-side power generation potential where installation conditions support it.</p>
+            <p>The ACE Mono PERC range uses 10BB cell technology and bifacial glass-to-glass construction. Available models include 540–555 Wp and 580–600 Wp modules.</p>
           </div>
           <div class="tech-card--primary" style="background: linear-gradient(135deg, #1a4d8f 0%, #0d2f5c 100%);">
-            <span class="tech-badge">N-Type TOPCon</span>
-            <h3>N-Type TOPCon Bifacial Technology</h3>
-            <p>Uses an N-type silicon base and a thin tunnel oxide passivation layer to further reduce recombination losses, achieving higher cell efficiency ceilings than standard Mono PERC. The ACE PRO and ACE MAX variants use N-Type TOPCon technology. The ACE MAX 615–650 Wp datasheet records module efficiency up to 24.06%, a Pmax temperature coefficient of -0.29%/°C (ACE PRO 605 Wp datasheet), zero LID, and enhanced crack tolerance.</p>
+            <span class="tech-badge">N-Type TOPCon 16BB</span>
+            <h3>N-Type TOPCon Technology</h3>
+            <p>The ACE PRO and ACE MAX ranges use N-Type TOPCon 16BB bifacial technology. These modules are designed for higher power output and long-term performance, with model capacities extending up to 650 Wp.</p>
+          </div>
+          <div class="tech-card--primary" style="grid-column: 1 / -1;">
+            <span class="tech-badge">Bifacial</span>
+            <h3>What Is Bifacial Solar Technology?</h3>
+            <p>Conventional monofacial solar panels primarily generate electricity from sunlight received on their front surface. Bifacial solar modules are designed to capture sunlight from both the front and rear sides. The rear side can utilise reflected sunlight from the installation surface and surrounding environment, creating additional electricity generation potential.</p>
+            <ul style="margin: 12px 0; padding-left: 1.2em; font-size: 0.9375rem; line-height: 1.7; color: rgba(255,255,255,0.82);">
+              <li>Potential for additional energy generation through rear-side illumination.</li>
+              <li>Better utilisation of available sunlight.</li>
+              <li>Additional performance potential depending on installation conditions.</li>
+              <li>Suitable for projects designed to benefit from bifacial module construction.</li>
+            </ul>
+            <p>The actual bifacial gain depends on factors such as ground reflectivity, mounting height, spacing and site design. It should be assessed as part of the project-specific energy yield calculation.</p>
           </div>
         </div>
 
+        <h3 class="certs-heading reveal">Mono PERC vs N-Type TOPCon: Which Technology Should You Choose?</h3>
+        <div class="specs-table-wrap reveal" role="region" aria-label="Mono PERC vs N-Type TOPCon comparison table" tabindex="0" style="overflow-x: auto; margin-bottom: 8px;">
+          <table class="specs-table">
+            <thead>
+              <tr>
+                <th scope="col">Parameter</th>
+                <th scope="col">Mono PERC</th>
+                <th scope="col">N-Type TOPCon</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Cell technology</td><td>Mono PERC 10BB</td><td>N-Type TOPCon 16BB</td></tr>
+              <tr><td>Module construction</td><td>Bifacial glass-to-glass</td><td>Bifacial glass-to-glass</td></tr>
+              <tr><td>Product options</td><td>ACE series</td><td>ACE PRO and ACE MAX</td></tr>
+              <tr><td>Key consideration</td><td>Established module technology</td><td>Advanced N-Type cell technology</td></tr>
+              <tr><td>Selection approach</td><td>Project specifications and economics</td><td>Efficiency, output and lifecycle requirements</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="certs-heading reveal">Designed Around the Factors That Matter in Solar Projects</h3>
         <div class="tech-secondary">
           <div class="tech-card reveal">
             <div class="tech-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
-            <h4>Zero LID</h4>
-            <p>N-Type TOPCon cells in the ACE MAX 615–650 Wp are specified with zero Light-Induced Degradation, meaning rated output from day one is not subject to the initial degradation seen in some P-type cell architectures.</p>
+            <h4>Bifacial Glass-to-Glass Construction</h4>
+            <p>The dual-glass structure supports bifacial module design, allowing the rear surface to utilise reflected sunlight where installation conditions permit.</p>
           </div>
           <div class="tech-card reveal reveal-delay-1">
+            <div class="tech-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+            </div>
+            <h4>Anti-Reflective Coated Glass</h4>
+            <p>Anti-reflective (AR) coated glass helps improve light utilisation at the module surface.</p>
+          </div>
+          <div class="tech-card reveal reveal-delay-2">
             <div class="tech-card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
             <h4>PID Resistance</h4>
-            <p>Potential-Induced Degradation risk in high-voltage string configurations is addressed through IEC 62804 compliance, relevant for projects with challenging environmental conditions.</p>
-          </div>
-          <div class="tech-card reveal reveal-delay-2">
-            <div class="tech-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <h4>Rear-Side Power Generation</h4>
-            <p>Bifacial glass-to-glass construction across the ACE Series allows rear-side irradiance to contribute to module output. ACE MAX models specify an 80% ±5% bifaciality factor. Actual gain is site-dependent and should be modelled with project-specific conditions.</p>
+            <p>The modules incorporate PID-resistant materials or construction, helping address the risk of potential-induced degradation.</p>
           </div>
           <div class="tech-card reveal reveal-delay-3">
             <div class="tech-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
             </div>
-            <h4>Temperature Behaviour</h4>
-            <p>The ACE PRO 605 Wp datasheet records a Pmax temperature coefficient of -0.29%/°C. Lower magnitude values indicate better high-temperature performance retention, relevant for warm-climate installations.</p>
+            <h4>Durable Module Construction</h4>
+            <p>Selected ACE models feature 6005-T6 anodised aluminium alloy frames and mechanical load ratings of 5400 Pa on the front and 2400 Pa on the rear.</p>
           </div>
           <div class="tech-card reveal reveal-delay-4">
             <div class="tech-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
             </div>
-            <h4>Crack Tolerance</h4>
-            <p>Pre and Post EL Testing during manufacturing identifies cracks before modules leave the factory. The ACE MAX 615–650 Wp is additionally specified with enhanced crack tolerance, providing an extra layer of resilience.</p>
+            <h4>Protection Against Environmental Exposure</h4>
+            <p>Selected models feature IP68-rated junction boxes, UV-resistant encapsulants and weather-resistant electrical components.</p>
           </div>
         </div>
 
@@ -2006,48 +2092,84 @@
     <section id="product-range" aria-labelledby="product-heading">
       <div class="container">
         <div class="section-intro reveal">
-          <span class="kicker">Product Range</span>
-          <h2 id="product-heading">ACE Series Product Family: Five Model Variants from 540 Wp to 650 Wp</h2>
-          <p>Five named model variants, each covering a defined capacity range and technology type. Efficiency figures are the maximum values recorded in each model's datasheet and represent the top of the capacity range within that variant, not a guaranteed value for every unit.</p>
+          <span class="kicker">ACE Modules</span>
+          <h2 id="product-heading">Explore the Skkytop ACE Series Solar Modules</h2>
+          <p>Whether you are planning an industrial rooftop installation or a large-scale solar project, the ACE Series offers different module capacities and technology configurations.</p>
         </div>
 
         <div class="product-cards" role="list">
           <div class="product-card reveal" role="listitem">
-            <span class="product-tag product-tag--perc">Mono PERC</span>
-            <h3>ACE 540–555 Wp</h3>
-            <div class="product-efficiency" aria-label="Module efficiency up to 21.56 percent">21.56%</div>
-            <div class="product-efficiency-label">Module efficiency (datasheet max)</div>
-            <p>Bifacial glass-to-glass construction. Suited to projects where established Mono PERC technology and capacities in the 540–555 Wp range meet design requirements.</p>
+            <span class="product-tag product-tag--perc">Mono PERC 10BB</span>
+            <h3>ACE – 540 Wp to 555 Wp</h3>
+            <div class="product-efficiency" aria-label="Maximum efficiency 21.56 percent">21.56%</div>
+            <div class="product-efficiency-label">Maximum efficiency</div>
+            <ul style="padding-left: 1.1em; margin-bottom: 12px; font-size: 0.875rem; line-height: 1.65; color: var(--brand-fg-secondary);">
+              <li>Bifacial glass-to-glass construction</li>
+              <li>144 half-cut solar cells</li>
+              <li>Anti-reflective coated glass</li>
+              <li>Positive power tolerance with current binning</li>
+            </ul>
+            <p><strong>Suitable for:</strong> Projects evaluating the 540–555 Wp module range.</p>
           </div>
           <div class="product-card reveal reveal-delay-1" role="listitem">
-            <span class="product-tag product-tag--perc">Mono PERC</span>
-            <h3>ACE 580–600 Wp</h3>
-            <div class="product-efficiency" aria-label="Module efficiency up to 21.48 percent">21.48%</div>
-            <div class="product-efficiency-label">Module efficiency (datasheet max)</div>
-            <p>Bifacial glass-to-glass construction. Addresses projects requiring Mono PERC modules at higher capacity steps in the 580–600 Wp range.</p>
+            <span class="product-tag product-tag--perc">Mono PERC 10BB</span>
+            <h3>ACE – 580 Wp to 600 Wp</h3>
+            <div class="product-efficiency" aria-label="Maximum efficiency 21.48 percent">21.48%</div>
+            <div class="product-efficiency-label">Maximum efficiency</div>
+            <ul style="padding-left: 1.1em; margin-bottom: 12px; font-size: 0.875rem; line-height: 1.65; color: var(--brand-fg-secondary);">
+              <li>Bifacial glass-to-glass construction</li>
+              <li>156 half-cut solar cells</li>
+              <li>Heavy-duty 6005-T6 aluminium frame</li>
+              <li>PID-resistant module</li>
+              <li>IP68-rated junction box</li>
+            </ul>
+            <p><strong>Suitable for:</strong> Projects requiring higher-wattage Mono PERC modules.</p>
           </div>
           <div class="product-card reveal reveal-delay-2" role="listitem">
-            <span class="product-tag product-tag--topcon">N-Type TOPCon</span>
-            <h3>ACE PRO 580–605 Wp</h3>
-            <div class="product-efficiency" aria-label="Module efficiency up to 23.42 percent">23.42%</div>
-            <div class="product-efficiency-label">Module efficiency (datasheet max)</div>
-            <p>Pmax temperature coefficient -0.29%/°C. Mechanical load rating 5400 Pa front / 2400 Pa rear. N-Type TOPCon performance in the 580–605 Wp range.</p>
+            <span class="product-tag product-tag--topcon">N-Type TOPCon 16BB</span>
+            <h3>ACE PRO – 580 Wp to 605 Wp</h3>
+            <div class="product-efficiency" aria-label="Maximum efficiency 23.42 percent">23.42%</div>
+            <div class="product-efficiency-label">Maximum efficiency</div>
+            <ul style="padding-left: 1.1em; margin-bottom: 12px; font-size: 0.875rem; line-height: 1.65; color: var(--brand-fg-secondary);">
+              <li>144 half-cut N-Type TOPCon bifacial cells</li>
+              <li>Module efficiency up to 23.42%</li>
+              <li>Anti-reflective coated front glass</li>
+              <li>PID-resistant and UV-resistant encapsulant</li>
+              <li>5400 Pa front and 2400 Pa rear mechanical load rating</li>
+            </ul>
+            <p><strong>Suitable for:</strong> Projects evaluating advanced N-Type TOPCon technology.</p>
           </div>
           <div class="product-card reveal reveal-delay-3" role="listitem">
-            <span class="product-tag product-tag--topcon">N-Type TOPCon</span>
-            <h3>ACE MAX 610–625 Wp</h3>
-            <div class="product-efficiency" aria-label="Module efficiency up to 23.14 percent">23.14%</div>
-            <div class="product-efficiency-label">Module efficiency (datasheet max)</div>
-            <p>Bifaciality factor 80% ±5%. N-Type TOPCon technology at capacity steps from 610 to 625 Wp.</p>
+            <span class="product-tag product-tag--topcon">N-Type TOPCon 16BB</span>
+            <h3>ACE MAX – 610 Wp to 625 Wp</h3>
+            <div class="product-efficiency" aria-label="Maximum efficiency 23.14 percent">23.14%</div>
+            <div class="product-efficiency-label">Maximum efficiency</div>
+            <ul style="padding-left: 1.1em; margin-bottom: 12px; font-size: 0.875rem; line-height: 1.65; color: var(--brand-fg-secondary);">
+              <li>132 half-cut N-Type TOPCon bifacial cells</li>
+              <li>Module efficiency up to 23.14%</li>
+              <li>80% ± 5% bifaciality factor</li>
+              <li>Glass-to-glass construction</li>
+              <li>IP68-rated junction box</li>
+            </ul>
+            <p><strong>Suitable for:</strong> Projects requiring high-wattage N-Type modules.</p>
           </div>
           <div class="product-card product-card--featured reveal reveal-delay-4" role="listitem">
-            <span class="product-tag product-tag--topcon">N-Type TOPCon</span>
-            <h3>ACE MAX 615–650 Wp</h3>
-            <div class="product-efficiency" aria-label="Module efficiency up to 24.06 percent">24.06%</div>
-            <div class="product-efficiency-label">Module efficiency (datasheet max)</div>
-            <p>Maximum capacity 650 Wp. Bifaciality factor 80% ±5%. Zero LID. Enhanced crack tolerance. The highest-capacity variant, suited to utility-scale and large-area installations.</p>
+            <span class="product-tag product-tag--topcon">N-Type TOPCon 16BB</span>
+            <h3>ACE MAX – 615 Wp to 650 Wp</h3>
+            <div class="product-efficiency" aria-label="Maximum efficiency 24.06 percent">24.06%</div>
+            <div class="product-efficiency-label">Maximum efficiency</div>
+            <ul style="padding-left: 1.1em; margin-bottom: 12px; font-size: 0.875rem; line-height: 1.65; color: var(--brand-fg-secondary);">
+              <li>132 half-cut N-Type TOPCon bifacial cells</li>
+              <li>Module efficiency up to 24.06%</li>
+              <li>80% ± 5% bifaciality factor</li>
+              <li>Enhanced crack tolerance MBB module</li>
+              <li>Excellent PID resistance and zero LID</li>
+              <li>Better weak-light performance</li>
+            </ul>
+            <p><strong>Suitable for:</strong> Large-scale projects prioritising higher module wattage and efficiency.</p>
           </div>
         </div>
+        <p class="reveal" style="margin-top: 32px; font-size: 0.875rem; text-align: center;">Common warranty offering across these five datasheets: 12-year product warranty on materials and workmanship and 30-year linear performance warranty. Warranty coverage is subject to the applicable Skkytop warranty documentation and terms.</p>
       </div>
     </section>
 
@@ -2056,57 +2178,43 @@
       <div class="container">
         <div class="section-intro reveal">
           <span class="kicker">Specifications</span>
-          <h2 id="specs-heading">Key Technical Specification Highlights Across the ACE Series</h2>
-          <p>Figures drawn from individual ACE Series datasheets, attributed to the specific model from which they originate. Full specifications for each model variant are available on request.</p>
+          <h2 id="specs-heading">Why Does Solar Panel Efficiency Matter for Your Project?</h2>
+          <p>Solar module efficiency indicates how effectively a panel converts the sunlight falling on its surface into electrical power. For installations with limited available space, module efficiency becomes an important selection factor.</p>
+          <p>A higher-wattage module may help achieve the required installed capacity with fewer modules, depending on its dimensions and the overall system design. However, wattage alone does not determine the energy generated by a solar installation.</p>
+          <ul style="display: inline-block; text-align: left; margin-top: 1em; padding-left: 1.2em; color: var(--brand-fg-secondary); line-height: 1.75;">
+            <li>Solar irradiance at the project location.</li>
+            <li>Module operating temperature.</li>
+            <li>Orientation and tilt angle.</li>
+            <li>Shading and installation conditions.</li>
+            <li>Inverter and system configuration.</li>
+            <li>Rear-side irradiance for bifacial modules.</li>
+          </ul>
+          <h3 class="certs-heading">How Does Temperature Affect Solar Module Performance?</h3>
+          <p>Solar modules operate under varying environmental conditions. As cell temperature increases, electrical output can decrease. This is why temperature coefficients are important when comparing solar modules, particularly for installations exposed to high ambient temperatures.</p>
+          <p>For example, the ACE PRO 605 Wp datasheet specifies a Pmax temperature coefficient of -0.29%/°C, while the ACE MAX 650 Wp datasheet provides a maximum module efficiency of 24.06%. Understanding these parameters helps project designers evaluate module performance under the expected site conditions.</p>
         </div>
 
-        <div class="specs-table-wrap reveal" role="region" aria-label="ACE Series specifications table" tabindex="0">
+        <h3 class="certs-heading reveal">Technical Specifications – Comparison</h3>
+        <div class="specs-table-wrap reveal" role="region" aria-label="ACE Series specifications table" tabindex="0" style="overflow-x: auto;">
           <table class="specs-table">
             <thead>
               <tr>
-                <th scope="col">Specification</th>
-                <th scope="col">Value / Detail</th>
+                <th scope="col">Product</th>
+                <th scope="col">Technology</th>
+                <th scope="col">Capacity</th>
+                <th scope="col">Maximum efficiency</th>
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td>Maximum Module Capacity</td>
-                <td><span class="specs-highlight">650 Wp</span> (ACE MAX 615–650 Wp). Range spans 540 Wp at the lower step to 650 Wp at the top of the ACE MAX 615–650 Wp datasheet.</td>
-              </tr>
-              <tr>
-                <td>Module Efficiency by Model</td>
-                <td>
-                  <strong>ACE MAX 615–650 Wp:</strong> up to <span class="specs-highlight">24.06%</span><br>
-                  <strong>ACE PRO 580–605 Wp:</strong> up to <span class="specs-highlight">23.42%</span><br>
-                  <strong>ACE MAX 610–625 Wp:</strong> up to <span class="specs-highlight">23.14%</span><br>
-                  <strong>ACE 540–555 Wp:</strong> up to <span class="specs-highlight">21.56%</span><br>
-                  <strong>ACE 580–600 Wp:</strong> up to <span class="specs-highlight">21.48%</span><br>
-                  <span style="font-size:0.8rem; color: var(--brand-fg-tertiary);">These are maximum values per datasheet; efficiency varies by wattage step within each model's range.</span>
-                </td>
-              </tr>
-              <tr>
-                <td>Bifaciality Factor</td>
-                <td><span class="specs-highlight">80% ±5%</span> (ACE MAX 610–625 Wp and ACE MAX 615–650 Wp datasheets). Actual rear-side generation gain is installation-dependent and should be assessed using site-specific albedo and mounting configuration data.</td>
-              </tr>
-              <tr>
-                <td>Pmax Temperature Coefficient</td>
-                <td><span class="specs-highlight">-0.29%/°C</span> (ACE PRO 605 Wp datasheet). Indicates the percentage reduction in maximum power output per degree Celsius rise above standard test conditions (25°C).</td>
-              </tr>
-              <tr>
-                <td>Mechanical Load Rating</td>
-                <td><span class="specs-highlight">5400 Pa front / 2400 Pa rear</span> (ACE PRO 580–605 Wp datasheet). Relevant for wind and snow load compliance in structural design.</td>
-              </tr>
-              <tr>
-                <td>Construction</td>
-                <td>Bifacial glass-to-glass construction across all ACE Series models, enabling rear-side light capture and contributing to module structural integrity and weathering resistance.</td>
-              </tr>
-              <tr>
-                <td>Zero LID and Enhanced Crack Tolerance</td>
-                <td>Specified for <span class="specs-highlight">ACE MAX 615–650 Wp</span>. Zero LID means no initial power loss from light-induced degradation on first exposure. Enhanced crack tolerance provides additional resilience in this model variant.</td>
-              </tr>
+              <tr><td>ACE</td><td>Mono PERC 10BB</td><td>540–555 Wp</td><td><span class="specs-highlight">21.56%</span></td></tr>
+              <tr><td>ACE</td><td>Mono PERC 10BB</td><td>580–600 Wp</td><td><span class="specs-highlight">21.48%</span></td></tr>
+              <tr><td>ACE PRO</td><td>N-Type TOPCon 16BB</td><td>580–605 Wp</td><td><span class="specs-highlight">23.42%</span></td></tr>
+              <tr><td>ACE MAX</td><td>N-Type TOPCon 16BB</td><td>610–625 Wp</td><td><span class="specs-highlight">23.14%</span></td></tr>
+              <tr><td>ACE MAX</td><td>N-Type TOPCon 16BB</td><td>615–650 Wp</td><td><span class="specs-highlight">24.06%</span></td></tr>
             </tbody>
           </table>
         </div>
+        <p class="reveal" style="margin-top: 16px; font-size: 0.875rem;">Efficiency figures are the maximum values listed in the respective datasheets, not guaranteed values for every model.</p>
       </div>
     </section>
 
@@ -2115,8 +2223,9 @@
       <div class="container">
         <div class="section-intro reveal">
           <span class="kicker">Quality &amp; Certifications</span>
-          <h2 id="quality-heading">Manufacturing Quality Controls and Certifications</h2>
-          <p>Module performance in the field begins with manufacturing consistency. The ACE Series is produced under automated manufacturing processes with two specific testing stages applied to verify module integrity before despatch.</p>
+          <h2 id="quality-heading">Quality Control Begins During Manufacturing</h2>
+          <p>The long-term performance of a solar module depends on more than the technology used in its solar cells. Manufacturing consistency, material quality and testing processes also play an important role.</p>
+          <p>At Skkytop, the manufacturing ecosystem includes automated production processes for module framing, lamination and final packaging, supported by testing facilities, storage and logistics infrastructure.</p>
         </div>
 
         <div class="quality-layout">
@@ -2125,7 +2234,6 @@
           </div>
           <div class="quality-content reveal reveal-delay-1">
             <div class="quality-testing">
-              <h3>Manufacturing Quality Controls</h3>
               <div class="quality-items">
                 <div class="quality-item">
                   <div class="quality-item-icon" aria-hidden="true">
@@ -2133,7 +2241,7 @@
                   </div>
                   <div>
                     <h4>Pre and Post EL Testing</h4>
-                    <p>Electroluminescence testing before and after the lamination stage detects cell cracks, broken contacts, and other internal defects not visible in standard visual inspection. This reduces the risk of shipping modules with latent manufacturing defects.</p>
+                    <p>Checks for cell cracks and module integrity.</p>
                   </div>
                 </div>
                 <div class="quality-item">
@@ -2142,7 +2250,16 @@
                   </div>
                   <div>
                     <h4>Flash Testing</h4>
-                    <p>Each module is flash-tested to verify that actual power output matches the rated specification within defined tolerance. Flash Testing provides a measurement record for each module and underpins the accuracy of the rated wattage assigned to it.</p>
+                    <p>Verifies module power output.</p>
+                  </div>
+                </div>
+                <div class="quality-item">
+                  <div class="quality-item-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </div>
+                  <div>
+                    <h4>Quality Compliance</h4>
+                    <p>Quality processes supported by applicable product and management-system certifications.</p>
                   </div>
                 </div>
                 <div class="quality-item">
@@ -2150,16 +2267,24 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                   </div>
                   <div>
-                    <h4>Automated Manufacturing Processes</h4>
-                    <p>Automated production lines reduce unit-to-unit variability and human error at critical assembly stages, contributing to consistent electrical and mechanical performance across production batches.</p>
+                    <h4>Manufacturing Control</h4>
+                    <p>Automated production processes for consistency across module manufacturing.</p>
                   </div>
                 </div>
               </div>
             </div>
 
             <div>
-              <p class="certs-heading">ISO Management System Certifications</p>
+              <p class="certs-heading">Product Certifications and Management Systems</p>
+              <p style="font-size: 0.875rem; margin-bottom: 14px;">The ACE datasheets list relevant product standards and management-system certifications, including:</p>
               <div class="certs-grid">
+                <div class="cert-pill"><div class="cert-pill-code">IS 14286</div></div>
+                <div class="cert-pill"><div class="cert-pill-code">IEC 61215</div></div>
+                <div class="cert-pill"><div class="cert-pill-code">IEC 61730</div></div>
+                <div class="cert-pill"><div class="cert-pill-code">IEC 62804</div></div>
+                <div class="cert-pill"><div class="cert-pill-code">IEC 61853</div></div>
+                <div class="cert-pill"><div class="cert-pill-code">IEC 61701</div></div>
+                <div class="cert-pill"><div class="cert-pill-code">IEC 62716</div></div>
                 <div class="cert-pill">
                   <div class="cert-pill-code">ISO 9001:2015</div>
                   <div class="cert-pill-desc">Quality Management System</div>
@@ -2170,41 +2295,10 @@
                 </div>
                 <div class="cert-pill">
                   <div class="cert-pill-code">ISO 45001:2018</div>
-                  <div class="cert-pill-desc">Occupational Health and Safety</div>
+                  <div class="cert-pill-desc">Occupational Health and Safety Management System</div>
                 </div>
               </div>
-
-              <p class="certs-heading">Product Standards Compliance</p>
-              <div class="certs-grid">
-                <div class="cert-pill">
-                  <div class="cert-pill-code">IEC 61215</div>
-                  <div class="cert-pill-desc">Design qualification and type approval</div>
-                </div>
-                <div class="cert-pill">
-                  <div class="cert-pill-code">IEC 61730</div>
-                  <div class="cert-pill-desc">Safety qualification</div>
-                </div>
-                <div class="cert-pill">
-                  <div class="cert-pill-code">IEC 62804</div>
-                  <div class="cert-pill-desc">PID resistance testing</div>
-                </div>
-                <div class="cert-pill">
-                  <div class="cert-pill-code">IEC 61853</div>
-                  <div class="cert-pill-desc">Performance testing and energy rating</div>
-                </div>
-                <div class="cert-pill">
-                  <div class="cert-pill-code">IEC 61701</div>
-                  <div class="cert-pill-desc">Salt mist corrosion resistance</div>
-                </div>
-                <div class="cert-pill">
-                  <div class="cert-pill-code">IEC 62716</div>
-                  <div class="cert-pill-desc">Ammonia resistance</div>
-                </div>
-                <div class="cert-pill">
-                  <div class="cert-pill-code">IS 14286</div>
-                  <div class="cert-pill-desc">Indian standard for flat plate PV modules</div>
-                </div>
-              </div>
+              <p style="font-size: 0.8125rem; margin-top: 14px;">The exact standards listed vary between product datasheets. Display only certificates and approvals applicable to the selected product.</p>
             </div>
           </div>
         </div>
@@ -2217,20 +2311,20 @@
         <div class="warranty-content">
           <div class="reveal">
             <span class="kicker">Warranty</span>
-            <h2 id="warranty-heading">12-Year Product Warranty and 30-Year Linear Performance Warranty</h2>
-            <p>All five ACE Series model variants carry the same warranty structure. The 30-year linear performance warranty is relevant to project financiers, EPCs, and developers building long-term revenue models around solar assets, committing to a defined minimum output level at each year of the warranty period rather than a step-down structure.</p>
+            <h2 id="warranty-heading">Long-Term Warranty Support</h2>
+            <p>The product range carries a 12-year product warranty and a 30-year linear performance warranty, subject to the applicable warranty terms.</p>
           </div>
 
           <div class="warranty-blocks reveal">
             <div class="warranty-block">
               <div class="warranty-years" aria-label="12 years">12</div>
               <div class="warranty-block-label">Year Product Warranty</div>
-              <p>Covers manufacturing defects and workmanship across all five ACE Series model variants: ACE 540–555 Wp, ACE 580–600 Wp, ACE PRO 580–605 Wp, ACE MAX 610–625 Wp, and ACE MAX 615–650 Wp.</p>
+              <p>On materials and workmanship.</p>
             </div>
             <div class="warranty-block">
               <div class="warranty-years" aria-label="30 years">30</div>
               <div class="warranty-block-label">Year Linear Performance Warranty</div>
-              <p>Covers power output retention over the module's operating life. Specific performance retention figures by year are set out in each model's datasheet, available on request.</p>
+              <p>Warranty coverage is subject to the applicable Skkytop warranty documentation and terms.</p>
             </div>
           </div>
         </div>
@@ -2242,8 +2336,8 @@
       <div class="container">
         <div class="section-intro reveal">
           <span class="kicker">Project Support</span>
-          <h2 id="services-heading">Project Support Services Alongside the ACE Series</h2>
-          <p>Skkytop provides structured project support services from pre-installation planning through to procurement and construction, covering the full range of installation types the ACE Series is designed for.</p>
+          <h2 id="services-heading">Beyond Solar Modules – Supporting Your Solar Project Requirements</h2>
+          <p>Selecting the right solar module is only one part of a successful solar installation. Project design, procurement, structural considerations and installation planning are equally important.</p>
         </div>
 
         <div class="services-layout">
@@ -2254,37 +2348,18 @@
             <div class="services-grid" role="list">
               <div class="service-item" role="listitem">
                 <h4>Engineering</h4>
-                <p>Site-specific layout design, structural analysis, and energy simulations for rooftop and ground-mounted configurations at feasibility and detailed design stages.</p>
+                <p>Site-specific layouts, structural design and energy simulations to support project planning.</p>
               </div>
               <div class="service-item" role="listitem">
                 <h4>Procurement</h4>
-                <p>Material sourcing and procurement coordination to match project-specific bill of materials requirements, working alongside ACE Series module supply.</p>
+                <p>Sourcing high-quality and cost-effective materials for project requirements.</p>
               </div>
               <div class="service-item" role="listitem">
                 <h4>Construction</h4>
-                <p>Installation planning with structured attention to safety compliance and project timeline management, applicable to new installations and retrofitting projects.</p>
-              </div>
-              <div class="service-item" role="listitem">
-                <h4>Rooftop Retrofitting</h4>
-                <p>Support for projects replacing or upgrading existing rooftop solar installations, including assessment of existing structural conditions.</p>
-              </div>
-              <div class="service-item" role="listitem">
-                <h4>Hybrid Integration</h4>
-                <p>Planning and integration support for solar projects combined with battery storage or other generation sources, covering module selection and system configuration.</p>
-              </div>
-              <div class="service-item" role="listitem">
-                <h4>Ground-Mounted Solar</h4>
-                <p>Project support for open-land solar installations, including structural and civil design coordination and module configuration for large-area deployments.</p>
-              </div>
-              <div class="service-item" role="listitem">
-                <h4>Floating Solar Applications</h4>
-                <p>Support for solar installations on water bodies, where module selection, structural configuration, and environmental conditions present distinct requirements.</p>
-              </div>
-              <div class="service-item" role="listitem">
-                <h4>Module Selection Assistance</h4>
-                <p>Evaluation of project capacity, installation type, available area, and location to identify suitable ACE Series configurations for your specific project.</p>
+                <p>Installation planning with a focus on safety and timely project execution.</p>
               </div>
             </div>
+            <p style="margin-top: 20px; font-size: 0.9rem;">Skkytop also describes tailored solutions for rooftop retrofitting, hybrid integration, ground-mounted installations and floating solar applications.</p>
           </div>
         </div>
       </div>
@@ -2297,45 +2372,39 @@
           <div class="selection-image-wrap reveal">
             <img src="assets/module-selection-guidance.jpg" alt="Solar engineer reviewing technical data on a tablet at a rooftop solar installation" loading="lazy">
             <div style="margin-top: 24px; background: var(--brand-bg); border: 1px solid var(--brand-border); border-radius: var(--radius-md); padding: 20px;">
-              <p style="font-size: 0.875rem; font-weight: 600; color: var(--brand-fg); margin-bottom: 8px;">Not sure which model suits your project?</p>
-              <p style="font-size: 0.8125rem; line-height: 1.6; margin-bottom: 16px;">Skkytop's Module Selection Assistance evaluates your project type, installation conditions, and capacity requirements before you commit to a specification.</p>
-              <a href="#enquiry-form" class="btn btn--secondary" style="font-size: 0.875rem; padding: 10px 18px;">Request Assistance</a>
+              <p style="font-size: 0.875rem; font-weight: 600; color: var(--brand-fg); margin-bottom: 8px;">Need help evaluating your options?</p>
+              <p style="font-size: 0.8125rem; line-height: 1.6; margin-bottom: 16px;">Share your project capacity, installation type and location with the Skkytop team to identify suitable module configurations.</p>
+              <a href="#enquiry-form" class="btn btn--secondary" style="font-size: 0.875rem; padding: 10px 18px;">Get Module Selection Assistance</a>
             </div>
           </div>
           <div>
             <div class="reveal">
               <span class="kicker">Module Selection</span>
-              <h2 id="selection-heading">Selecting the Right ACE Series Variant for Your Project</h2>
-              <p>Choosing between Mono PERC and N-Type TOPCon variants, and between specific capacity steps, is best done with reference to the actual conditions of a project rather than general rules.</p>
+              <h2 id="selection-heading">Not Sure Which ACE Module Is Right for Your Project?</h2>
+              <p>Selecting a solar module involves more than choosing the highest available wattage. A module must match your system design, installation conditions and energy requirements.</p>
             </div>
-            <div class="selection-items" style="margin-top: 32px;">
-              <div class="selection-item reveal">
-                <h3>Available Installation Space</h3>
-                <p>If your project has constrained roof or land area and a fixed energy target, higher-efficiency models (ACE PRO or ACE MAX variants with up to 23.42% or 24.06% module efficiency at datasheet maximums) allow more capacity within the available footprint. For projects where space is not a binding constraint, Mono PERC variants in the 540–600 Wp range may offer a suitable capacity-to-cost profile.</p>
-              </div>
-              <div class="selection-item reveal reveal-delay-1">
-                <h3>Rooftop Installations</h3>
-                <p>Rooftop installations, particularly commercial and industrial facilities, frequently operate under limited space and elevated temperature conditions. Higher-efficiency N-Type TOPCon models with lower Pmax temperature coefficients are worth evaluating for rooftop projects in warm climates. The -0.29%/°C coefficient in the ACE PRO 605 Wp datasheet provides a reference point.</p>
-              </div>
-              <div class="selection-item reveal reveal-delay-2">
-                <h3>Ground-Mounted Installations</h3>
-                <p>Ground-mounted projects with available land area are well-suited to the ACE MAX range where bifacial gain from ground albedo is achievable. The 80% ±5% bifaciality factor (ACE MAX datasheets) should be modelled with actual site albedo values, not applied as a fixed uplift.</p>
-              </div>
-              <div class="selection-item reveal reveal-delay-3">
-                <h3>Project Capacity and Scale</h3>
-                <p>Utility-scale projects benefit from higher per-module wattage to reduce module count, cabling, and balance-of-system component quantities. The ACE MAX 615–650 Wp is the highest-capacity model at up to 650 Wp per module. For mid-scale commercial projects, the ACE PRO 580–605 Wp range provides N-Type TOPCon performance at a commercially suited capacity step.</p>
-              </div>
-              <div class="selection-item reveal reveal-delay-4">
-                <h3>Location and Environmental Conditions</h3>
-                <p>Projects in coastal or industrial environments should note that IEC 61701 (salt mist) and IEC 62716 (ammonia resistance) are listed in ACE Series product standards compliance. PID risk in high-voltage string configurations is addressed through IEC 62804 compliance.</p>
-              </div>
-              <div class="selection-item reveal reveal-delay-5">
-                <h3>Long-Term Degradation Considerations</h3>
-                <p>All ACE Series models carry a 30-year linear performance warranty. For projects where initial output retention is a priority, the zero LID characteristic of the ACE MAX 615–650 Wp eliminates the first-year degradation step associated with some P-type cell technologies.</p>
-              </div>
+            <div class="specs-table-wrap reveal" role="region" aria-label="Module selection factors table" tabindex="0" style="overflow-x: auto; margin-top: 32px;">
+              <table class="specs-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Selection factor</th>
+                    <th scope="col">What to evaluate</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Required system capacity</td><td>Total planned installed DC capacity</td></tr>
+                  <tr><td>Available installation area</td><td>Module dimensions and layout</td></tr>
+                  <tr><td>Technology</td><td>Mono PERC or N-Type TOPCon</td></tr>
+                  <tr><td>Module efficiency</td><td>Power output relative to module area</td></tr>
+                  <tr><td>Bifacial potential</td><td>Ground reflectivity and rear-side exposure</td></tr>
+                  <tr><td>Temperature coefficient</td><td>Expected operating temperature</td></tr>
+                  <tr><td>Mechanical requirements</td><td>Wind, snow and mounting conditions</td></tr>
+                  <tr><td>Warranty</td><td>Product and linear performance coverage</td></tr>
+                </tbody>
+              </table>
             </div>
             <div class="selection-cta-row reveal">
-              <a href="#enquiry-form" class="btn btn--primary">Request Module Selection Assistance</a>
+              <a href="#enquiry-form" class="btn btn--primary">Get Module Selection Assistance</a>
             </div>
           </div>
         </div>
@@ -2347,9 +2416,9 @@
       <div class="container">
         <div class="enquiry-layout">
           <div class="enquiry-info reveal">
-            <span class="kicker">Get a Quote</span>
-            <h2 id="form-heading">Request a Quotation or Project Enquiry</h2>
-            <p>Use this form to submit a project enquiry or request a quotation for ACE Series modules. Providing details about your project type, installation configuration, capacity requirement, and location allows us to respond with relevant model recommendations and pricing information. All enquiries are handled directly by Skkytop's sales team.</p>
+            <span class="kicker">Request a Quote</span>
+            <h2 id="form-heading">How can I request a quotation for ACE Series modules?</h2>
+            <p>Contact the Skkytop team with your required module capacity, project location, application type and approximate system size to discuss suitable product options and availability.</p>
 
             <div class="enquiry-contact-row">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -2361,23 +2430,19 @@
               <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px;" role="list">
                 <li style="font-size: 0.8375rem; color: var(--brand-fg-secondary); display: flex; gap: 8px; align-items: flex-start;">
                   <span style="color: var(--brand-accent); font-weight: 700; flex-shrink: 0; margin-top: 1px;">&#8227;</span>
-                  Project type (EPC, developer-led, owner-occupied commercial, agricultural, floating, hybrid)
+                  Required module capacity
                 </li>
                 <li style="font-size: 0.8375rem; color: var(--brand-fg-secondary); display: flex; gap: 8px; align-items: flex-start;">
                   <span style="color: var(--brand-accent); font-weight: 700; flex-shrink: 0; margin-top: 1px;">&#8227;</span>
-                  Installation type (rooftop, ground-mounted, floating, hybrid)
+                  Project location
                 </li>
                 <li style="font-size: 0.8375rem; color: var(--brand-fg-secondary); display: flex; gap: 8px; align-items: flex-start;">
                   <span style="color: var(--brand-accent); font-weight: 700; flex-shrink: 0; margin-top: 1px;">&#8227;</span>
-                  Target system capacity in kWp or MWp, or estimated module quantity
+                  Application type
                 </li>
                 <li style="font-size: 0.8375rem; color: var(--brand-fg-secondary); display: flex; gap: 8px; align-items: flex-start;">
                   <span style="color: var(--brand-accent); font-weight: 700; flex-shrink: 0; margin-top: 1px;">&#8227;</span>
-                  Project location (country and region or state)
-                </li>
-                <li style="font-size: 0.8375rem; color: var(--brand-fg-secondary); display: flex; gap: 8px; align-items: flex-start;">
-                  <span style="color: var(--brand-accent); font-weight: 700; flex-shrink: 0; margin-top: 1px;">&#8227;</span>
-                  Contact details and any additional technical requirements
+                  Approximate system size
                 </li>
               </ul>
             </div>
@@ -2453,39 +2518,87 @@
       </div>
     </section>
 
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="faq-heading">
+      <div class="container container--narrow">
+        <div class="section-intro reveal">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+            <details class="selection-item faq-item reveal">
+              <summary><h3>What is the Skkytop ACE Series?</h3></summary>
+              <p>The Skkytop ACE Series is a range of solar modules incorporating Mono PERC and N-Type TOPCon technologies. The supplied datasheets cover module capacities from 540 Wp to 650 Wp.</p>
+            </details>
+            <details class="selection-item faq-item reveal">
+              <summary><h3>What is the difference between Mono PERC and N-Type TOPCon solar panels?</h3></summary>
+              <p>Mono PERC and N-Type TOPCon use different solar cell technologies. The ACE Mono PERC range uses 10BB cells, while ACE PRO and ACE MAX use N-Type TOPCon 16BB technology. Their electrical specifications and efficiency vary by model.</p>
+            </details>
+            <details class="selection-item faq-item reveal">
+              <summary><h3>What are bifacial solar modules?</h3></summary>
+              <p>Bifacial modules can generate electricity from both their front and rear surfaces. Their additional energy generation potential depends on reflected sunlight and installation conditions.</p>
+            </details>
+            <details class="selection-item faq-item reveal">
+              <summary><h3>What is the advantage of glass-to-glass solar panels?</h3></summary>
+              <p>Glass-to-glass modules use glass on both the front and rear sides. This construction supports bifacial module design and provides a dual-glass structure.</p>
+            </details>
+            <details class="selection-item faq-item reveal">
+              <summary><h3>What is the maximum wattage available in the ACE Series?</h3></summary>
+              <p>The highest wattage listed in the supplied ACE datasheets is 650 Wp, available in the ACE MAX N-Type TOPCon 16BB range.</p>
+            </details>
+            <details class="selection-item faq-item reveal">
+              <summary><h3>What warranty is available with Skkytop ACE solar modules?</h3></summary>
+              <p>The supplied datasheets specify a 12-year product warranty on materials and workmanship and a 30-year linear performance warranty. Complete coverage is subject to the applicable warranty documentation.</p>
+            </details>
+            
+        </div>
+      </div>
+    </section>
+
     <!-- FOOTER CTA BAND -->
     <section id="footer-cta" aria-labelledby="footer-cta-heading">
       <div class="bg-glow" aria-hidden="true" style="width:600px;height:400px;background:rgba(91,141,239,0.15);top:50%;left:50%;transform:translate(-50%,-50%);"></div>
       <div class="container">
         <div class="footer-cta-content">
           <div class="reveal">
-            <span class="kicker">Start Your Evaluation</span>
-            <h2 id="footer-cta-heading">Start Your ACE Series Project Evaluation</h2>
-            <p>Whether you are at the feasibility stage, preparing a bill of materials, or comparing module options before procurement, Skkytop's team can provide datasheets, model-specific specifications, and project-level guidance to support your decision. The ACE Series covers Mono PERC and N-Type TOPCon bifacial variants from 540 Wp to 650 Wp, with Module Selection Assistance, engineering input, and procurement support available alongside module supply.</p>
+            <span class="kicker">Skkytop ACE Series</span>
+            <h2 id="footer-cta-heading">Let’s Build a More Efficient Solar Future Together</h2>
+            <p style="margin-bottom: 0;">Every solar project has different energy requirements. Whether you are planning an industrial rooftop installation, a commercial solar system or a large-scale solar project, choosing the right module is an important step.</p>
+            <p>Explore the Skkytop ACE Series and find a solar module that aligns with your project requirements.</p>
           </div>
 
+          <div class="reveal">
+            <span class="kicker">Product Datasheets and Company Brochure</span>
+          </div>
           <div class="footer-cta-badges reveal">
             <span class="cta-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              12-Year Product Warranty
+              ACE 540–555 Wp Datasheet
             </span>
             <span class="cta-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              30-Year Linear Performance Warranty
+              ACE 580–600 Wp Datasheet
             </span>
             <span class="cta-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              IEC 61215 and IEC 61730 Certified
+              ACE PRO 580–605 Wp Datasheet
             </span>
             <span class="cta-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              540–650 Wp Range
+              ACE MAX 610–625 Wp Datasheet
+            </span>
+            <span class="cta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              ACE MAX 615–650 Wp Datasheet
+            </span>
+            <span class="cta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Complete Skkytop Company Brochure
             </span>
           </div>
 
           <div class="footer-cta-actions reveal">
-            <a href="#enquiry-form" class="btn btn--primary">Request a Quotation</a>
-            <a href="mailto:sales@skkytop.com" class="btn btn--ghost">Email the Sales Team</a>
+            <a href="#enquiry-form" class="btn btn--primary">Request a Product Quotation</a>
+            <a href="mailto:sales@skkytop.com" class="btn btn--ghost">Download Product Brochure</a>
           </div>
         </div>
       </div>
@@ -2682,40 +2795,61 @@
 <footer id="footer">
   <style>
     #footer {
-      background: #0d1a2e;
-      color: rgba(255, 255, 255, 0.72);
+      --ft-blue: #012A93;
+      --ft-orange: #FD8001;
+      --ft-cyan: #01CAF9;
+      --ft-text: #4a5568;
+      --ft-line: rgba(1, 42, 147, 0.10);
+      position: relative;
+      background: #F5F8FF;
+      color: var(--ft-text);
       font-family: var(--font-body, 'Inter', system-ui, sans-serif);
       font-size: 0.875rem;
       line-height: 1.6;
-      padding: 64px 32px 36px;
+      padding: 72px 32px 32px;
+      border-top: 1px solid var(--ft-line);
+    }
+    /* thin brand accent line along the top edge */
+    #footer::before {
+      content: '';
+      position: absolute;
+      top: -1px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--ft-blue) 0%, var(--ft-cyan) 55%, var(--ft-orange) 100%);
     }
     #footer-inner {
-      max-width: 1360px;
+      max-width: 1200px;
       margin: 0 auto;
       display: grid;
       grid-template-columns: 1.6fr 1fr 1fr;
-      gap: 48px 56px;
+      gap: 48px 64px;
       align-items: start;
     }
     #footer-brand-col {
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 20px;
     }
     #footer-brand-mark {
       display: block;
     }
+    #footer-brand-col > img {
+      align-self: flex-start;
+    }
     #footer-tagline {
-      color: rgba(255, 255, 255, 0.52);
-      font-size: 0.8125rem;
-      max-width: 30ch;
-      line-height: 1.65;
+      color: var(--ft-text);
+      font-size: 0.875rem;
+      max-width: 34ch;
+      line-height: 1.7;
       margin: 0;
     }
     #footer-contact-list {
       list-style: none;
       margin: 0;
-      padding: 0;
+      padding: 16px 0 0;
+      border-top: 1px solid var(--ft-line);
       display: flex;
       flex-direction: column;
       gap: 8px;
@@ -2724,25 +2858,32 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 0.8125rem;
-      color: rgba(255, 255, 255, 0.6);
+      font-size: 0.875rem;
+      color: var(--ft-text);
+    }
+    #footer-contact-list svg {
+      color: var(--ft-blue);
     }
     #footer-contact-list a {
-      color: rgba(255, 255, 255, 0.72);
+      color: var(--ft-text);
+      font-weight: 500;
       text-decoration: none;
       transition: color 0.16s ease;
     }
     #footer-contact-list a:hover {
-      color: var(--brand-accent-2, #5b8def);
+      color: var(--ft-orange);
     }
     .footer-col-heading {
       font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
-      font-size: 0.6875rem;
+      font-size: 0.75rem;
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.35);
+      color: var(--ft-blue);
       margin: 0 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ft-cyan);
+      display: inline-block;
     }
     .footer-nav-list {
       list-style: none;
@@ -2753,22 +2894,24 @@
       gap: 10px;
     }
     .footer-nav-list a {
-      color: rgba(255, 255, 255, 0.62);
+      color: var(--ft-blue);
       text-decoration: none;
       font-size: 0.875rem;
-      transition: color 0.16s ease;
+      font-weight: 500;
+      transition: color 0.16s ease, padding-left 0.16s ease;
     }
     .footer-nav-list a:hover {
-      color: rgba(255, 255, 255, 0.95);
+      color: var(--ft-orange);
+      padding-left: 4px;
     }
     #footer-divider {
-      max-width: 1360px;
+      max-width: 1200px;
       margin: 48px auto 0;
       border: none;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-top: 1px solid var(--ft-line);
     }
     #footer-bottom {
-      max-width: 1360px;
+      max-width: 1200px;
       margin: 24px auto 0;
       display: flex;
       align-items: center;
@@ -2777,28 +2920,30 @@
       gap: 12px;
     }
     #footer-copy {
-      color: rgba(255, 255, 255, 0.3);
-      font-size: 0.8rem;
+      color: var(--ft-text);
+      font-size: 0.8125rem;
       margin: 0;
     }
     #footer-cta-link {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 9px 22px;
-      background: var(--brand-accent, #1a4d8f);
+      padding: 10px 24px;
+      background: var(--ft-orange);
       color: #fff;
-      font-size: 0.8125rem;
+      font-size: 0.875rem;
       font-weight: 600;
       letter-spacing: 0.02em;
       border-radius: 7px;
       text-decoration: none;
-      transition: background 0.18s ease, transform 0.14s ease;
-      box-shadow: 0 2px 12px rgba(26, 77, 143, 0.28);
+      transition: background 0.18s ease, transform 0.14s ease, box-shadow 0.18s ease;
+      box-shadow: 0 2px 12px rgba(253, 128, 1, 0.28);
     }
     #footer-cta-link:hover {
-      background: var(--brand-accent-2, #5b8def);
+      background: #e57300;
+      color: #fff;
       transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(253, 128, 1, 0.38);
     }
     @media (max-width: 860px) {
       #footer-inner {
@@ -2811,7 +2956,7 @@
     }
     @media (max-width: 540px) {
       #footer {
-        padding: 48px 20px 32px;
+        padding: 56px 16px 28px;
       }
       #footer-inner {
         grid-template-columns: 1fr;
@@ -2824,9 +2969,12 @@
         flex-direction: column;
         align-items: flex-start;
       }
+      #footer-cta-link {
+        width: 100%;
+      }
     }
     #footer *:focus-visible {
-      outline: 2px solid var(--brand-accent-2, #5b8def);
+      outline: 2px solid var(--ft-blue);
       outline-offset: 3px;
     }
   </style>
@@ -2835,8 +2983,8 @@
 
     <!-- Brand column -->
     <div id="footer-brand-col">
-      <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/skkytop-2.png" alt="SKKYTOP  logo" style="max-height:32px;width:auto;object-fit:contain;display:block" loading="lazy">
-      <p id="footer-tagline">High-performance solar modules engineered for demanding commercial and industrial projects.</p>
+      <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/skkytop-2.png" alt="SKKYTOP  logo" style="max-height:40px;width:auto;object-fit:contain;display:block" loading="lazy">
+      <p id="footer-tagline">High-Efficiency Solar Modules Engineered for Long-Term Performance</p>
       <ul id="footer-contact-list">
         <li>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;opacity:0.5">

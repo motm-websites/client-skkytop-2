@@ -1,40 +1,61 @@
 <footer id="footer">
   <style>
     #footer {
-      background: #0d1a2e;
-      color: rgba(255, 255, 255, 0.72);
+      --ft-blue: #012A93;
+      --ft-orange: #FD8001;
+      --ft-cyan: #01CAF9;
+      --ft-text: #4a5568;
+      --ft-line: rgba(1, 42, 147, 0.10);
+      position: relative;
+      background: #F5F8FF;
+      color: var(--ft-text);
       font-family: var(--font-body, 'Inter', system-ui, sans-serif);
       font-size: 0.875rem;
       line-height: 1.6;
-      padding: 64px 32px 36px;
+      padding: 72px 32px 32px;
+      border-top: 1px solid var(--ft-line);
+    }
+    /* thin brand accent line along the top edge */
+    #footer::before {
+      content: '';
+      position: absolute;
+      top: -1px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--ft-blue) 0%, var(--ft-cyan) 55%, var(--ft-orange) 100%);
     }
     #footer-inner {
-      max-width: 1360px;
+      max-width: 1200px;
       margin: 0 auto;
       display: grid;
       grid-template-columns: 1.6fr 1fr 1fr;
-      gap: 48px 56px;
+      gap: 48px 64px;
       align-items: start;
     }
     #footer-brand-col {
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 20px;
     }
     #footer-brand-mark {
       display: block;
     }
+    #footer-brand-col > img {
+      align-self: flex-start;
+    }
     #footer-tagline {
-      color: rgba(255, 255, 255, 0.52);
-      font-size: 0.8125rem;
-      max-width: 30ch;
-      line-height: 1.65;
+      color: var(--ft-text);
+      font-size: 0.875rem;
+      max-width: 34ch;
+      line-height: 1.7;
       margin: 0;
     }
     #footer-contact-list {
       list-style: none;
       margin: 0;
-      padding: 0;
+      padding: 16px 0 0;
+      border-top: 1px solid var(--ft-line);
       display: flex;
       flex-direction: column;
       gap: 8px;
@@ -43,25 +64,32 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 0.8125rem;
-      color: rgba(255, 255, 255, 0.6);
+      font-size: 0.875rem;
+      color: var(--ft-text);
+    }
+    #footer-contact-list svg {
+      color: var(--ft-blue);
     }
     #footer-contact-list a {
-      color: rgba(255, 255, 255, 0.72);
+      color: var(--ft-text);
+      font-weight: 500;
       text-decoration: none;
       transition: color 0.16s ease;
     }
     #footer-contact-list a:hover {
-      color: var(--brand-accent-2, #5b8def);
+      color: var(--ft-orange);
     }
     .footer-col-heading {
       font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
-      font-size: 0.6875rem;
+      font-size: 0.75rem;
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.35);
+      color: var(--ft-blue);
       margin: 0 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ft-cyan);
+      display: inline-block;
     }
     .footer-nav-list {
       list-style: none;
@@ -72,22 +100,24 @@
       gap: 10px;
     }
     .footer-nav-list a {
-      color: rgba(255, 255, 255, 0.62);
+      color: var(--ft-blue);
       text-decoration: none;
       font-size: 0.875rem;
-      transition: color 0.16s ease;
+      font-weight: 500;
+      transition: color 0.16s ease, padding-left 0.16s ease;
     }
     .footer-nav-list a:hover {
-      color: rgba(255, 255, 255, 0.95);
+      color: var(--ft-orange);
+      padding-left: 4px;
     }
     #footer-divider {
-      max-width: 1360px;
+      max-width: 1200px;
       margin: 48px auto 0;
       border: none;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-top: 1px solid var(--ft-line);
     }
     #footer-bottom {
-      max-width: 1360px;
+      max-width: 1200px;
       margin: 24px auto 0;
       display: flex;
       align-items: center;
@@ -96,28 +126,30 @@
       gap: 12px;
     }
     #footer-copy {
-      color: rgba(255, 255, 255, 0.3);
-      font-size: 0.8rem;
+      color: var(--ft-text);
+      font-size: 0.8125rem;
       margin: 0;
     }
     #footer-cta-link {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 9px 22px;
-      background: var(--brand-accent, #1a4d8f);
+      padding: 10px 24px;
+      background: var(--ft-orange);
       color: #fff;
-      font-size: 0.8125rem;
+      font-size: 0.875rem;
       font-weight: 600;
       letter-spacing: 0.02em;
       border-radius: 7px;
       text-decoration: none;
-      transition: background 0.18s ease, transform 0.14s ease;
-      box-shadow: 0 2px 12px rgba(26, 77, 143, 0.28);
+      transition: background 0.18s ease, transform 0.14s ease, box-shadow 0.18s ease;
+      box-shadow: 0 2px 12px rgba(253, 128, 1, 0.28);
     }
     #footer-cta-link:hover {
-      background: var(--brand-accent-2, #5b8def);
+      background: #e57300;
+      color: #fff;
       transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(253, 128, 1, 0.38);
     }
     @media (max-width: 860px) {
       #footer-inner {
@@ -130,7 +162,7 @@
     }
     @media (max-width: 540px) {
       #footer {
-        padding: 48px 20px 32px;
+        padding: 56px 16px 28px;
       }
       #footer-inner {
         grid-template-columns: 1fr;
@@ -143,9 +175,12 @@
         flex-direction: column;
         align-items: flex-start;
       }
+      #footer-cta-link {
+        width: 100%;
+      }
     }
     #footer *:focus-visible {
-      outline: 2px solid var(--brand-accent-2, #5b8def);
+      outline: 2px solid var(--ft-blue);
       outline-offset: 3px;
     }
   </style>
@@ -154,8 +189,8 @@
 
     <!-- Brand column -->
     <div id="footer-brand-col">
-      <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/skkytop-2.png" alt="SKKYTOP  logo" style="max-height:32px;width:auto;object-fit:contain;display:block" loading="lazy">
-      <p id="footer-tagline">High-performance solar modules engineered for demanding commercial and industrial projects.</p>
+      <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/skkytop-2.png" alt="SKKYTOP  logo" style="max-height:40px;width:auto;object-fit:contain;display:block" loading="lazy">
+      <p id="footer-tagline">High-Efficiency Solar Modules Engineered for Long-Term Performance</p>
       <ul id="footer-contact-list">
         <li>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;opacity:0.5">
