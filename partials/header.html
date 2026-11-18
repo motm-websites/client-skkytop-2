@@ -1,0 +1,324 @@
+<nav id="nav">
+  <style>
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 9000;
+      background: var(--brand-bg, #ffffff);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    }
+    #nav.scrolled {
+      border-color: rgba(26, 77, 143, 0.12);
+      box-shadow: 0 2px 24px rgba(26, 77, 143, 0.08);
+      background: rgba(255, 255, 255, 0.97);
+    }
+    #nav-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 32px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    #nav-brand {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      margin-right: auto;
+      text-decoration: none;
+    }
+    #nav-brand [data-lpb-logo] {
+      display: block;
+    }
+    #nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    #nav-links li {
+      position: relative;
+    }
+    #nav-links a {
+      display: block;
+      padding: 8px 13px;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      white-space: nowrap;
+      border-radius: 6px;
+      transition: color 0.18s ease, background 0.18s ease;
+    }
+    #nav-links a:hover {
+      color: var(--brand-accent, #1a4d8f);
+      background: rgba(26, 77, 143, 0.06);
+    }
+    #nav-links a.nav-current {
+      color: var(--brand-accent, #1a4d8f);
+      font-weight: 600;
+    }
+    #nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 16px;
+      padding: 9px 20px;
+      background: var(--brand-accent, #1a4d8f);
+      color: #fff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      border-radius: 7px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.18s ease, transform 0.14s ease, box-shadow 0.18s ease;
+      box-shadow: 0 2px 10px rgba(26, 77, 143, 0.18);
+    }
+    #nav-cta:hover {
+      background: var(--brand-accent-2, #5b8def);
+      box-shadow: 0 4px 18px rgba(91, 141, 239, 0.28);
+      transform: translateY(-1px);
+    }
+    #nav-hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      border-radius: 7px;
+      margin-left: 8px;
+      flex-shrink: 0;
+      transition: background 0.15s ease;
+    }
+    #nav-hamburger:hover {
+      background: rgba(26, 77, 143, 0.07);
+    }
+    #nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--brand-fg, #111111);
+      border-radius: 2px;
+      transition: transform 0.22s ease, opacity 0.18s ease;
+      transform-origin: center;
+    }
+    #nav-hamburger[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    #nav-hamburger[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    #nav-hamburger[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+    #nav-mobile-panel {
+      display: none;
+      flex-direction: column;
+      background: var(--brand-bg, #ffffff);
+      border-top: 1px solid rgba(26, 77, 143, 0.1);
+      padding: 12px 24px 20px;
+      gap: 2px;
+      box-shadow: 0 8px 32px rgba(26, 77, 143, 0.1);
+      max-height: calc(100vh - 68px);
+      overflow-y: auto;
+    }
+    #nav-mobile-panel.open {
+      display: flex;
+    }
+    #nav-mobile-panel a {
+      display: block;
+      padding: 11px 10px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      border-radius: 7px;
+      transition: color 0.15s ease, background 0.15s ease;
+    }
+    #nav-mobile-panel a:hover {
+      color: var(--brand-accent, #1a4d8f);
+      background: rgba(26, 77, 143, 0.06);
+    }
+    #nav-mobile-panel a.nav-cta-mobile {
+      margin-top: 10px;
+      background: var(--brand-accent, #1a4d8f);
+      color: #fff;
+      text-align: center;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    #nav-mobile-panel a.nav-cta-mobile:hover {
+      background: var(--brand-accent-2, #5b8def);
+    }
+    @media (max-width: 1100px) {
+      #nav-links {
+        display: none;
+      }
+      #nav-cta {
+        display: none;
+      }
+      #nav-hamburger {
+        display: flex;
+      }
+    }
+    @media (max-width: 600px) {
+      #nav-inner {
+        padding: 0 20px;
+        height: 60px;
+      }
+    }
+    #nav *:focus-visible {
+      outline: 2px solid var(--brand-accent, #1a4d8f);
+      outline-offset: 3px;
+    }
+  </style>
+
+  <div id="nav-inner">
+    <a id="nav-brand" href="#" aria-label="Home">
+      <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/skkytop-2.png" alt="SKKYTOP  logo" style="max-height:40px;width:auto;object-fit:contain;display:block" loading="lazy">
+    </a>
+
+    <ul id="nav-links" role="list">
+      <li><a href="#target-audience">Who It's For</a></li>
+      <li><a href="#technology-explainer">Technology</a></li>
+      <li><a href="#product-range">Product Range</a></li>
+      <li><a href="#technical-specifications">Specifications</a></li>
+      <li><a href="#quality-assurance">Quality &amp; Certifications</a></li>
+      <li><a href="#warranty">Warranty</a></li>
+      <li><a href="#project-support-services">Project Support</a></li>
+      <li><a href="#module-selection-guidance">Module Selection</a></li>
+    </ul>
+
+    <a id="nav-cta" href="#enquiry-form">Get a Quote</a>
+
+    <button id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-mobile-panel">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <div id="nav-mobile-panel" role="navigation" aria-label="Mobile navigation">
+    <a href="#target-audience">Who It's For</a>
+    <a href="#technology-explainer">Technology</a>
+    <a href="#product-range">Product Range</a>
+    <a href="#technical-specifications">Specifications</a>
+    <a href="#quality-assurance">Quality &amp; Certifications</a>
+    <a href="#warranty">Warranty</a>
+    <a href="#project-support-services">Project Support</a>
+    <a href="#module-selection-guidance">Module Selection</a>
+    <a href="#enquiry-form" class="nav-cta-mobile">Get a Quote</a>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        const nav = document.getElementById('nav');
+        const hamburger = document.getElementById('nav-hamburger');
+        const mobilePanel = document.getElementById('nav-mobile-panel');
+
+        // Scroll state
+        window.addEventListener('scroll', function () {
+          if (window.scrollY > 24) {
+            nav.classList.add('scrolled');
+          } else {
+            nav.classList.remove('scrolled');
+          }
+        }, { passive: true });
+
+        // Hamburger toggle
+        if (hamburger && mobilePanel) {
+          hamburger.addEventListener('click', function () {
+            const isOpen = mobilePanel.classList.toggle('open');
+            hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+          });
+
+          // Close on mobile link click
+          mobilePanel.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              mobilePanel.classList.remove('open');
+              hamburger.setAttribute('aria-expanded', 'false');
+              hamburger.setAttribute('aria-label', 'Open navigation menu');
+            });
+          });
+
+          // Close on outside click
+          document.addEventListener('click', function (e) {
+            if (!nav.contains(e.target)) {
+              mobilePanel.classList.remove('open');
+              hamburger.setAttribute('aria-expanded', 'false');
+              hamburger.setAttribute('aria-label', 'Open navigation menu');
+            }
+          });
+        }
+
+        // Smooth scroll for anchor links
+        nav.querySelectorAll('a[href^="#"]').forEach(function (link) {
+          link.addEventListener('click', function (e) {
+            const hash = link.getAttribute('href');
+            if (hash && hash.length > 1) {
+              const target = document.querySelector(hash);
+              if (target) {
+                e.preventDefault();
+                const offset = nav.offsetHeight + 12;
+                const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                window.scrollTo({ top: top, behavior: 'smooth' });
+              }
+            }
+          });
+        });
+
+        // Active section highlighting via IntersectionObserver
+        var allLinks = nav.querySelectorAll('a[href^="#"]');
+        var sectionIds = [];
+        allLinks.forEach(function (l) {
+          var h = l.getAttribute('href');
+          if (h && h.length > 1) sectionIds.push(h.slice(1));
+        });
+
+        if ('IntersectionObserver' in window && sectionIds.length) {
+          var activeId = null;
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                activeId = entry.target.id;
+                allLinks.forEach(function (l) {
+                  var h = l.getAttribute('href');
+                  if (h === '#' + activeId) {
+                    l.classList.add('nav-current');
+                  } else {
+                    l.classList.remove('nav-current');
+                  }
+                });
+              }
+            });
+          }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
+
+          sectionIds.forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) io.observe(el);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+</nav>

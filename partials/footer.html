@@ -1,0 +1,209 @@
+<footer id="footer">
+  <style>
+    #footer {
+      background: #0d1a2e;
+      color: rgba(255, 255, 255, 0.72);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.875rem;
+      line-height: 1.6;
+      padding: 64px 32px 36px;
+    }
+    #footer-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 48px 56px;
+      align-items: start;
+    }
+    #footer-brand-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    #footer-brand-mark {
+      display: block;
+    }
+    #footer-tagline {
+      color: rgba(255, 255, 255, 0.52);
+      font-size: 0.8125rem;
+      max-width: 30ch;
+      line-height: 1.65;
+      margin: 0;
+    }
+    #footer-contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    #footer-contact-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+    #footer-contact-list a {
+      color: rgba(255, 255, 255, 0.72);
+      text-decoration: none;
+      transition: color 0.16s ease;
+    }
+    #footer-contact-list a:hover {
+      color: var(--brand-accent-2, #5b8def);
+    }
+    .footer-col-heading {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.35);
+      margin: 0 0 18px;
+    }
+    .footer-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-nav-list a {
+      color: rgba(255, 255, 255, 0.62);
+      text-decoration: none;
+      font-size: 0.875rem;
+      transition: color 0.16s ease;
+    }
+    .footer-nav-list a:hover {
+      color: rgba(255, 255, 255, 0.95);
+    }
+    #footer-divider {
+      max-width: 1360px;
+      margin: 48px auto 0;
+      border: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    #footer-bottom {
+      max-width: 1360px;
+      margin: 24px auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    #footer-copy {
+      color: rgba(255, 255, 255, 0.3);
+      font-size: 0.8rem;
+      margin: 0;
+    }
+    #footer-cta-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 22px;
+      background: var(--brand-accent, #1a4d8f);
+      color: #fff;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      border-radius: 7px;
+      text-decoration: none;
+      transition: background 0.18s ease, transform 0.14s ease;
+      box-shadow: 0 2px 12px rgba(26, 77, 143, 0.28);
+    }
+    #footer-cta-link:hover {
+      background: var(--brand-accent-2, #5b8def);
+      transform: translateY(-1px);
+    }
+    @media (max-width: 860px) {
+      #footer-inner {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 32px;
+      }
+      #footer-brand-col {
+        grid-column: 1 / -1;
+      }
+    }
+    @media (max-width: 540px) {
+      #footer {
+        padding: 48px 20px 32px;
+      }
+      #footer-inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      #footer-brand-col {
+        grid-column: auto;
+      }
+      #footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+    #footer *:focus-visible {
+      outline: 2px solid var(--brand-accent-2, #5b8def);
+      outline-offset: 3px;
+    }
+  </style>
+
+  <div id="footer-inner">
+
+    <!-- Brand column -->
+    <div id="footer-brand-col">
+      <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/skkytop-2.png" alt="SKKYTOP  logo" style="max-height:32px;width:auto;object-fit:contain;display:block" loading="lazy">
+      <p id="footer-tagline">High-performance solar modules engineered for demanding commercial and industrial projects.</p>
+      <ul id="footer-contact-list">
+        <li>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;opacity:0.5">
+            <rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/>
+          </svg>
+          <a href="mailto:sales@skkytop.com">sales@skkytop.com</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Navigation column 1 -->
+    <div>
+      <p class="footer-col-heading">Product</p>
+      <ul class="footer-nav-list">
+        <li><a href="#target-audience">Who It's For</a></li>
+        <li><a href="#technology-explainer">Technology</a></li>
+        <li><a href="#product-range">Product Range</a></li>
+        <li><a href="#technical-specifications">Specifications</a></li>
+        <li><a href="#quality-assurance">Quality &amp; Certifications</a></li>
+      </ul>
+    </div>
+
+    <!-- Navigation column 2 -->
+    <div>
+      <p class="footer-col-heading">Support</p>
+      <ul class="footer-nav-list">
+        <li><a href="#warranty">Warranty</a></li>
+        <li><a href="#project-support-services">Project Support</a></li>
+        <li><a href="#module-selection-guidance">Module Selection</a></li>
+        <li><a href="#enquiry-form">Get a Quote</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <hr id="footer-divider" aria-hidden="true">
+
+  <div id="footer-bottom">
+    <p id="footer-copy">&copy; <span id="footer-year"></span> Skkytop. All rights reserved.</p>
+    <a id="footer-cta-link" href="#enquiry-form">Request a Quote</a>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var yearEl = document.getElementById('footer-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+      } catch (e) {}
+    })();
+  </script>
+</footer>
